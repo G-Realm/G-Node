@@ -10,30 +10,6 @@ export class HRoomChatSettings {
   appendToPacket(packet: HPacket): void;
 
   /**
-   * What chat mode does the room use
-   */
-  get mode(): number;
-  set mode(val: number);
-
-  /**
-   * How wide are the bubbles
-   */
-  get bubbleWidth(): number;
-  set bubbleWidth(val: number);
-
-  /**
-   * What is the scrollspeed
-   */
-  get scrollSpeed(): number;
-  set scrollSpeed(val: number);
-
-  /**
-   * What is the hear range
-   */
-  get fullHearRange(): number;
-  set fullHearRange(val: number);
-
-  /**
    * What is the flood sensitivity level
    */
   get floodSensitivity(): number;
